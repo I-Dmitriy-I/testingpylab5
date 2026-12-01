@@ -1,0 +1,17 @@
+
+# Dataset
+creditcard.csv
+
+# CatBoost logs
+catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# System files
+.DS_Store
